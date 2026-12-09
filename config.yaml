@@ -1,0 +1,31 @@
+# Settings only — never secrets.
+# API keys and tokens belong in .env, which is never shipped.
+#
+# There is deliberately no `model:` block. Which model you run on is your
+# choice and your account, so Session 1 connects it (`hermes model`, or
+# `hermes portal` for a Nous Portal login). Until then the agent has nothing
+# to think with, and will say so.
+
+# Keep secrets out of logs, transcripts and anything the agent prints.
+security:
+  redact_secrets: true
+
+# A filesystem safety net. Before a destructive edit, Hermes snapshots the
+# files it is about to touch, so a wrong turn is recoverable. Session 4 leans
+# on this.
+checkpoints:
+  enabled: true
+
+# Show what each turn costs, from the first conversation. Session 8 is about
+# running the thing for real, and cost is part of that.
+display:
+  show_cost: true
+
+# Ask before the things that matter, and get out of the way for the rest.
+approvals:
+  mode: smart
+
+# The whole course assumes the agent remembers your business between sessions.
+memory:
+  memory_enabled: true
+  user_profile_enabled: true

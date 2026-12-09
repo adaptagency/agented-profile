@@ -1,0 +1,13 @@
+# The Build With AI Agents course profile.
+#
+# Install:  hermes profile install <path-or-git-url> --alias
+# Update:   hermes profile update agented
+#
+# Every field except `name` has a sensible default.
+
+name: agented
+version: 1.0.0
+description: "Build With AI Agents — the course's skills and context, so you start from a working setup rather than an empty one."
+hermes_requires: ">=0.23.0"
+author: "Adapt Agency"
+license: "Proprietary"
