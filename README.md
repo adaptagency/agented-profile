@@ -18,6 +18,7 @@ hermes portal         # or: sign in to Nous Portal, which covers the models and 
 Start talking to it:
 
 ```bash
+hermes                # your agent — the profile your commands use
 agented chat          # the alias, if you installed with --alias
 hermes -p agented chat   # or name the profile directly
 ```
