@@ -5,10 +5,8 @@ The preconfigured Hermes profile the course promises. It carries the course's sk
 ## Install
 
 ```bash
-hermes profile install <path-to-this-folder> --alias
+hermes profile install github.com/adaptagency/agented-profile --alias
 ```
-
-If you were given a git URL instead, use that in place of the path.
 
 Then connect a model — the profile deliberately does not choose one for you:
 
