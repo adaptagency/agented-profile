@@ -1,6 +1,6 @@
 # The Build With AI Agents course profile.
 #
-# Install:  hermes profile install <path-or-git-url> --alias
+# Install:  hermes profile install github.com/adaptagency/agented-profile --alias
 # Update:   hermes profile update agented
 #
 # Every field except `name` has a sensible default.
